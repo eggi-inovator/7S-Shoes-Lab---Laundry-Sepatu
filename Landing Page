@@ -1,0 +1,213 @@
+export default function LandingPage7SShoesLab() {
+  return (
+    <div className="min-h-screen bg-[#F5F5F5] text-[#0F0F0F] font-sans">
+      {/* Hero Section */}
+      <section className="bg-[#0F0F0F] text-white px-6 py-16">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p className="text-[#C8A96A] tracking-[0.2em] uppercase text-sm mb-3">
+              Premium Shoes & Bag Care
+            </p>
+            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-5">
+              7S Shoes Lab
+            </h1>
+            <p className="text-lg text-gray-300 mb-8 leading-relaxed">
+              Jasa laundry sepatu, tas, dan flatshoes dengan hasil bersih, rapi, dan premium.
+              Cocok untuk daily wear, sneakers favorit, hingga material leather, suede, dan nubuck.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <a
+                href="https://wa.me/6285142406218"
+                target="_blank"
+                className="bg-[#C8A96A] hover:opacity-90 transition px-6 py-3 rounded-2xl font-semibold"
+              >
+                Chat WhatsApp
+              </a>
+
+              <a
+                href="https://www.instagram.com/7sshoeslab?igsh=MWJlbTVicjRkdmpkaQ=="
+                target="_blank"
+                className="border border-white px-6 py-3 rounded-2xl font-semibold hover:bg-white hover:text-black transition"
+              >
+                Lihat Instagram
+              </a>
+            </div>
+
+            <div className="mt-8 flex flex-wrap gap-4 text-sm text-gray-300">
+              <div className="bg-white/10 px-4 py-2 rounded-xl">✔ Free Antar Jemput Min. 2 Pasang</div>
+              <div className="bg-white/10 px-4 py-2 rounded-xl">✔ Fast Response</div>
+              <div className="bg-white/10 px-4 py-2 rounded-xl">✔ Premium Treatment</div>
+            </div>
+          </div>
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop"
+              alt="Sneakers"
+              className="rounded-3xl shadow-2xl object-cover w-full h-[500px]"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="px-6 py-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">Layanan Kami</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Treatment profesional untuk menjaga sepatu dan tas tetap bersih, nyaman dipakai, dan tampil maksimal.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-white p-8 rounded-3xl shadow-md border border-gray-100">
+              <h3 className="text-2xl font-bold mb-4">Deep Clean</h3>
+              <p className="text-gray-600 mb-5">
+                Pembersihan menyeluruh untuk sneakers dan sepatu harian.
+              </p>
+              <p className="text-3xl font-bold text-[#C8A96A]">Rp45K</p>
+            </div>
+
+            <div className="bg-white p-8 rounded-3xl shadow-md border border-gray-100">
+              <h3 className="text-2xl font-bold mb-4">Leather Treatment</h3>
+              <p className="text-gray-600 mb-5">
+                Treatment khusus material leather, suede, dan nubuck.
+              </p>
+              <p className="text-3xl font-bold text-[#C8A96A]">Rp70K</p>
+            </div>
+
+            <div className="bg-white p-8 rounded-3xl shadow-md border border-gray-100">
+              <h3 className="text-2xl font-bold mb-4">Bag & Flatshoes Care</h3>
+              <p className="text-gray-600 mb-5">
+                Perawatan tas dan flatshoes agar tetap bersih dan awet.
+              </p>
+              <p className="text-3xl font-bold text-[#C8A96A]">Start 35K</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Us */}
+      <section className="px-6 py-16 bg-white">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1200&auto=format&fit=crop"
+              alt="Shoe Cleaning"
+              className="rounded-3xl shadow-xl w-full h-[450px] object-cover"
+            />
+          </div>
+
+          <div>
+            <h2 className="text-4xl font-bold mb-6">Kenapa Pilih 7S Shoes Lab?</h2>
+
+            <div className="space-y-5">
+              <div className="p-5 rounded-2xl border border-gray-200">
+                <h3 className="font-bold text-xl mb-2">Premium Chemical</h3>
+                <p className="text-gray-600">
+                  Menggunakan treatment yang aman untuk berbagai jenis material.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl border border-gray-200">
+                <h3 className="font-bold text-xl mb-2">Detail & Teliti</h3>
+                <p className="text-gray-600">
+                  Setiap sepatu dan tas dikerjakan dengan proses cleaning yang detail.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl border border-gray-200">
+                <h3 className="font-bold text-xl mb-2">Free Pickup Delivery</h3>
+                <p className="text-gray-600">
+                  Gratis antar jemput area Bekasi minimal 2 pasang sepatu.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section className="px-6 py-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">Price List</h2>
+            <p className="text-gray-600">Harga transparan tanpa biaya tersembunyi.</p>
+          </div>
+
+          <div className="overflow-x-auto bg-white rounded-3xl shadow-lg">
+            <table className="w-full text-left">
+              <thead className="bg-[#0F0F0F] text-white">
+                <tr>
+                  <th className="p-5">Layanan</th>
+                  <th className="p-5">Harga</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-5">Deep Clean</td>
+                  <td className="p-5">Rp45.000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-5">Leather / Suede / Nubuck</td>
+                  <td className="p-5">Rp70.000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-5">Flatshoes Regular</td>
+                  <td className="p-5">Rp35.000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-5">Bag Regular</td>
+                  <td className="p-5">Rp50.000</td>
+                </tr>
+                <tr>
+                  <td className="p-5">Express Service</td>
+                  <td className="p-5">+Rp20.000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="px-6 py-20 bg-[#0F0F0F] text-white text-center">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-4xl font-bold mb-5">
+            Sepatu Kotor? Serahkan ke 7S Shoes Lab 👟
+          </h2>
+
+          <p className="text-gray-300 text-lg mb-8">
+            Booking sekarang dan bikin sepatu favorit kamu tampil bersih, fresh, dan lebih percaya diri dipakai lagi.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            <a
+              href="https://wa.me/6285142406218"
+              target="_blank"
+              className="bg-[#C8A96A] px-8 py-4 rounded-2xl font-bold hover:opacity-90 transition"
+            >
+              Order Sekarang
+            </a>
+
+            <a
+              href="https://tiktok.com/@7s.shoeslab/"
+              target="_blank"
+              className="border border-white px-8 py-4 rounded-2xl font-bold hover:bg-white hover:text-black transition"
+            >
+              TikTok Kami
+            </a>
+          </div>
+
+          <div className="mt-10 text-gray-400 text-sm space-y-2">
+            <p>📍 7S Shoes Lab - Laundry Sepatu</p>
+            <p>📱 WhatsApp: +62 851-4240-6218</p>
+            <p>Instagram: @7sshoeslab</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  )
+}
